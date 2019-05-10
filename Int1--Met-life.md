@@ -15,3 +15,5 @@
 15.how to perform Edit button function inside grid view ?
 16.how to load data table in drop down 
 17. How u Authenticate ur application?
+18.What is the purpose for Business layer and Facede layer
+19.in 3 layer architecture, why we need business layer?
