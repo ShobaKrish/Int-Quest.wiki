@@ -13,3 +13,8 @@
 13.State management
 14.Temp tables
 15.Diff between SP and functions
+16.Global.asax
+17.Log file- namespace
+18.Generic and collections
+19.Abstact class is also called as ? keyword
+20.Token Authentication
