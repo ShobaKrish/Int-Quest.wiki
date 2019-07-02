@@ -73,3 +73,48 @@ storing frquent;y used data/information in  memory
 Types: 
  
 Output Caching : Output cache stores a copy of the finally rendered HTML pages or part of pages sent to the client.
+
+Page caching : To cache a entire page output
+Eg:
+<%@ OutputCache Duration = 5 VaryByParam = "ID" %>
+
+
+Fragment caching:
+segment of a page cached
+
+Eg: contact us page in main page 
+
+Data caching :
+Data is cached in the form of object
+
+Cache["Website"] = "CSharpCorner";  
+
+
+
+
+
+Generic and collections:
+
+Collections
+
+//List of students
+ArrayList studentList = new ArrayList();
+Student objStudent = new Student();
+objStudent.Name = "Rajat";
+objStudent.RollNo = 1;
+ 
+studentList.Add(objStudent);
+ 
+
+Any datatype can be added in the arraylist.
+
+
+List<Student> lstStudents = new List<Student>();
+ 
+Student objStudent = new Student();
+objStudent.Name = "Rajat";
+objStudent.RollNo = 1;
+ 
+lstStudents.Add(objStudent);
+
+Datatype specified in the list can only be added to a list(lststudent)
