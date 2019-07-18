@@ -4,7 +4,8 @@ select  ID ,count(id) from tabl group by id having count(id) > 1
 
 
 2.Use of generic in real world
- class ListOperation  
+**Using int** 
+class ListOperation  
     {  
         public static int Addition()  
         {  
@@ -19,6 +20,28 @@ select  ID ,count(id) from tabl group by id having count(id) > 1
             return result;  
         }  
     }  
+
+**using object**
+class Program
+{
+    static void Main(string[] args)
+    {
+        List<Address> addressList = new List<Address>();
+
+        addressList.Add(new Address() { 
+            Street = "Main Street",
+            Zip = "1234"
+        });
+    }
+}
+
+public class Address
+{
+    public string Street { get; set; }
+
+    public string Zip { get; set; }
+}
+
 3.Class diagram to create - ex survey onkey
 
 4.bodmas rule
