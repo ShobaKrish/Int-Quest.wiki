@@ -53,3 +53,12 @@ list of non negative integer into single
 ex:tac,act
 
 
+Logic
+
+The following is the logic.
+
+Convert both strings to character arrays.
+Sort the character arrays in ascending/descending order, but use the same ordering on both of the character sets.
+Create two strings out of the two sorted character set arrays.
+Compare the strings.
+If they are not equal, they are not Anagrams.
