@@ -46,8 +46,9 @@ public class Address
 
 4.bodmas rule
 
-[123,132,45,678,92]=> [1231324567892]
+5. [123,132,45,678,92]=> [1231324567892]
 list of non negative integer into single
+value = value.Replace(",","");
 
 5.anagram- check whether the given string is a anagram 
 ex:tac,act
