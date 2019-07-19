@@ -173,3 +173,7 @@ SELECT
 FROM cteReports 
 ORDER BY EmpLevel, MgrID 
 
+
+
+**Identify the continuous alphabets?**
+Example ABAcus
