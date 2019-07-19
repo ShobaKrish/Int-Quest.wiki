@@ -50,6 +50,15 @@ public class Address
 list of non negative integer into single
 value = value.Replace(",","");
 
+
+**using string.join**
+**convert int array to string array and replace comma with empty space**
+int[] array = {1,2,3,4,5};
+
+string ids = String.Join(",", array.Select(p=>p.ToString()).ToArray());
+
+//output  = "1,2,3,4,5";
+
 5.anagram- check whether the given string is a anagram 
 ex:tac,act
 
