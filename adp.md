@@ -191,3 +191,5 @@ Example ABAcus
 7.Diff between Httpget and HTTP post
 8. Datastructure conceptin c# 
 9.Diff between Array,Array List ,List Item
+10.How to reverse a string without Array.reverse / for loop 
+Ans: Linq
