@@ -189,3 +189,5 @@ Example ABAcus
 5.Max limit store in List  and How u  manage memory in storing list
 6.Anugular : What is component. How do u run angular code , unit test ,debug
 7.Diff between Httpget and HTTP post
+8. Datastructure concept: 
+9.Diff between Array,Array List ,List Item
