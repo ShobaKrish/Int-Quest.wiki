@@ -188,3 +188,4 @@ Example ABAcus
 4.Reverse a string without using Reverse() and for loop
 5.Max limit store in List  and How u  manage memory in storing list
 6.Anugular : What is component. How do u run angular code , unit test ,debug
+7.Diff between Httpget and HTTP post
