@@ -177,3 +177,14 @@ ORDER BY EmpLevel, MgrID
 
 **Identify the continuous alphabets?**
 Example ABAcus
+
+
+
+
+
+1.Data structure 
+2.Reference type and value types example
+3.Stack memory  and heap memory
+4.Reverse a string without using Reverse() and for loop
+5.Max limit store in List  and How u  manage memory in storing list
+6.Anugular : What is component. How do u run angular code , unit test ,debug
