@@ -193,3 +193,4 @@ Example ABAcus
 9.Diff between Array,Array List ,List Item
 10.How to reverse a string without Array.reverse / for loop 
 Ans: Linq
+https://www.c-sharpcorner.com/blogs/reverse-string-without-inbuilt-function-and-using-inbuilt-function
