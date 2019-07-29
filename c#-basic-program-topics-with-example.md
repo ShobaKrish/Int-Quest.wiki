@@ -55,3 +55,67 @@ static void Main(string[] args)
     }  
     Console.ReadLine();  
 }  
+
+
+**1.Reverse a srting :**
+**1.1 Using the loop**
+
+public static string Reverse(string stringToReverse )
+{
+char[] stringArray = stringToReverse.ToCharArray();
+string reverse = String.Empty;
+for(int i=stringArray.Length-1;i>=0;i--)
+{
+reverse += stringArray[i];
+}
+ 
+return reverse;
+}
+
+**1.2 Using Reverse method of array class( built -in function)**
+public static string Reverse(string stringToReverse )
+{
+char[] stringArray = stringToReverse.ToCharArray();
+string reverse = String.Empty;
+ 
+Array.Reverse(stringArray);
+ 
+return new string(stringArray);
+}
+
+**1.3 Using Linq(looping)**
+
+public static string Reverse(string stringToReverse )
+{
+//calculate length of the string
+ 
+int length=stringToReverse.Length-1;
+ 
+//create character array of the size of the string
+char[] reverseString = new char[length+1];
+ 
+//loop through the original string and assign elements in reverse order
+stringToReverse.ToCharArray().ToList().ForEach
+(
+x =>
+{
+reverseString[length] = x;
+length=length - 1;
+}
+);
+ 
+return new string(reverseString);
+}
+
+**1.4 Using Linq with built in **
+
+private static void ReverseStringWithInbuiltMethod(string stringInput)  
+ {       
+            // using Linq  
+  
+    var resultstring = new string(stringInput.ToCharArray().Reverse().ToArray());  
+    Console.WriteLine(resultstring);  
+  
+    Console.ReadLine();  
+  
+ }  
