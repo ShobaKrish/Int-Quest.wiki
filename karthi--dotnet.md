@@ -79,3 +79,6 @@
 40. events - 
 
 41. new - to hide base class properties
+42.What is the use of @ Register directives?
+43.What is the concept of Postback in ASP.NET?
+44.Please briefly explain ASP.NET Page life Cycle?
