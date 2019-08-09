@@ -118,3 +118,28 @@ objStudent.RollNo = 1;
 lstStudents.Add(objStudent);
 
 Datatype specified in the list can only be added to a list(lststudent)
+
+
+
+
+
+Answer
+
+
+
+1. Can we have multiple constructor?
+yes. Using Constructor overloading
+
+2. Row Lock in sql?
+ROWLOCK means that SQL will lock only the affected row, and not the entire table or the page in the table where the data is stored when performing the delete.
+
+3.UPDLock()
+ you should use UPDLOCK when you read a value that you plan to 
+update later in the same transaction to prevent the value from changing.
+
+4. Types of exceptions?
+1. SystemException Eg:Nullreference Exception ,Index Out of Range 
+2. ApplicationException 
+SystemException class is used for CLR related runtime errors.
+Exception class includes important properties e.g Message, StackTrack, InnerException, data etc
+
