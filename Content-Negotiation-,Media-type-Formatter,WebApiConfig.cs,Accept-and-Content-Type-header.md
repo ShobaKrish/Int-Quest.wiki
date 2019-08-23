@@ -1,3 +1,17 @@
+1.Content Negotiation 
+2.WEbapi.config
+3.App-start -files
+3.Trigger types : Instead of /after insert
+4.Authentication - dynamically 
+5.Only return type : json/xml - use accpet header 
+6.O -data
+7.Cors enabled browser
+8.If no authentication for http request what happens?
+9. Cross join
+10 Formatter - mediatype formatter
+
+
+
 One of the standards of the RESTful service is that, the client should have the ability to decide in which format they want the response - XML, JSON etc. A request that is sent to the server includes an Accept header. Using the Accept header the client can specify the format for the response. For example
 
 Accept: application/xml returns XML
