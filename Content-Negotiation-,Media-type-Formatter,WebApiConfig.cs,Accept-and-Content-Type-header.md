@@ -11,7 +11,7 @@
 10 Formatter - mediatype formatter
 11.Token based Authentication
 12.Routing
-13.Types of routing
+13.Types of routing Convention based routing , Attribute routing 
 14.Types of filters
 
 
