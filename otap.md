@@ -48,3 +48,49 @@ When an exception is caught, we can perform some operations, like logging the er
 https://algorithms.tutorialhorizon.com/graph-print-all-paths-between-source-and-destination/
 
 Recursive algorithm to find possible paths between  2 given nodes
+
+
+https://www.pluralsight.com/guides/throw-re-throw-expectations
+https://berserkerdotnet.github.io/blog/rethrow-exception-correctly-in-dotnet/
+
+The easiest way to rethrow the exception without losing the original stack trace is to just do throw and don’t pass the exception object. Here is the same DoSomeUsefulWork method that just does throw:
+
+https://www.geeksforgeeks.org/find-paths-given-source-destination/
+namespace CSharpException
+{
+    public class Program
+    {
+        public static void Main(string[] args)
+        {
+            try
+            {
+                DoSomeUsefulWork();
+            }
+            catch(Exception ex) { Console.WriteLine(ex.StackTrace); }
+        }
+
+        private static void DoSomeUsefulWork()
+        {
+            try
+            {
+                ICanThrowException();
+                ICanThrowException();
+            }
+            catch (Exception ex)
+            {
+                Log(ex);
+                throw ex;
+            }
+        }
+
+        private static void ICanThrowException()
+        {
+            throw new Exception("Bad thing happened");
+        }
+
+        private static void Log(Exception ex)
+        {
+            // Intentionally left blank
+        }
+    }
+}
