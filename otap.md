@@ -94,3 +94,53 @@ namespace CSharpException
         }
     }
 }
+========================================================
+
+
+
+int ringHights= [10, 9, 10, 9, 8, 6, 10, 8, 8, 6];
+
+pattern = [];
+
+var startHeight = 10;
+var currPos = startHeight;
+var result = [];
+for(i = 1; i < ringHeights.length; i++ ) {
+	// pass 1: 10 >= 9
+	// pass 2: 9 >= 10
+	// pass 3: 10 >= 9
+	if( currPos >= ringHeights[i]) {
+		result.push(true);
+	} else {
+		result.push(false);
+	}
+	currPos = ringHeights[i];
+	true, false
+
+}
+
+// To find all possibilties
+for(var position= 1; position< ringHeights.length; position++) {
+	findPossibilities(position) 
+}
+
+findPossibilities(position) {
+	for(i = position; i < ringHeights.length; i++ ) {
+
+	}
+}
+
+
+move() {
+
+}
+
+Run 1:
+
+Run 2:
+Run 3:
+Run 4:
+Run 5:
+Run 6:
+
+
