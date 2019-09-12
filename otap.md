@@ -144,3 +144,75 @@ Run 5:
 Run 6:
 
 
+
+ 
+
+## 2 of 4
+##  
+## Question
+## What is the output when this program is run? Explain what is happening.
+public class Something
+{
+abstract class Animal {
+public abstract void sayHello();
+}
+class Cow : Animal {
+public override void sayHello()
+{
+Console.WriteLine("moo!");
+}
+}
+class Dog : Animal {
+public override void sayHello()
+{
+Console.WriteLine("woof!");
+}
+}
+class Cat : Animal {
+public override void sayHello()
+{
+Console.WriteLine("meow!");
+}
+}
+void sayHello(Animal a)
+{
+Console.WriteLine("??!");
+}
+void sayHello(Dog d)
+{
+Console.WriteLine("woof!");
+}
+public static void main(String[] args)
+{
+new Something().doIt();
+}
+public void doIt()
+{
+Animal[] animals = {new Cow(),new Dog(),new Cat()};
+foreach (Animal animal in animals) {
+animal.sayHello();
+sayHello(animal);
+}
+}
+}
+
+## Output:
+
+Main Function calls doIt() method by Creating instance of Something class
+DoIt method creates instance of Animals array and calls 3 classes in the following order
+1.Cow
+2.Dog
+3.Cat
+
+animal.sayHello();=> As Cow,Dog and Cat classes inherited by Animal class. this sayHello method of respective classes will be called during its turn.
+Follwed by sayHello() method of Animal class
+
+//Calls Cow class followed by its say hello method
+1. moo!
+2. ??!
+// Calls Dog followed by its say hello method
+3.woof!
+4.??!
+// Calls cat followed by its say hello method
+5.meow!
+6.??!
