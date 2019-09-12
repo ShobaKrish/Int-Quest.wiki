@@ -271,3 +271,30 @@ namespace MyApp
         }
     }
 }
+
+
+
+## Any one of the best paths represented as a boolean array eg. 10 ->10 -> 9 -> 8 ->8 -> 8 -> 6(passes
+## through 7 rings) would be represented as-
+## {true, false, true, true, true, false, false, true, true, true}
+
+int[] ringHeights={10,9,10,9,8,6,10,8,8,6};
+int firstposition =10
+bool[] bestpath(int[] ringHeights)
+{
+for(i = 0; i < ringHeights.length; i++ )
+{
+if(bool[i-1]==false)
+{
+ringheight[i]=ringheight[i-1]
+}
+if(ringheight[i] >= ringheight[i+1])
+{
+bool[i] = true
+}
+else
+{
+bool[i] = false
+}
+}
+}
