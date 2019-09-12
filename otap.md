@@ -216,3 +216,58 @@ Follwed by sayHello() method of Animal class
 // Calls cat followed by its say hello method
 5.meow!
 6.??!
+
+## Question
+## What is the best way to re
+## throw a previously caught exception? Give an example.
+
+
+ Re-throwing an exception means calling the throw statement without an exception object, inside a catch block. It can only be used inside a catch block.
+ 
+We have a Calculator class with Divide method. In .NET, when a number is being divided by 0, it throws the DivideByZeroException. In the Divide method, we have code to catch this exception, log to the console, and re-throw the exception.
+
+When we pass  0 as a divisor, it prints as "Can't divide by 0" to the console before re-throwing the exception.
+Stack trace maintains proper information, pointing to line 26 as the line that the error occurred at, even though it was re-thrown on line 32.
+
+**If we call throw keyword with exception object , stack trace shows information like, error occured in the line where exception thrown  rather than the line it occured.**
+**So, its always best practive to use 'throw' keyword while rethrowing an exception **
+
+
+using System;
+
+namespace MyApp
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            var calculator = new Calculator();
+
+            Console.WriteLine("Enter number");
+            int number = int.Parse(Console.ReadLine());
+
+            Console.WriteLine("Enter divisor");
+            int divisor = int.Parse(Console.ReadLine());
+
+            Console.WriteLine(calculator.Divide(number, divisor));
+        }
+
+        class Calculator
+        {
+            public int Divide(int number, int divisor)
+            {
+                try
+                {
+                    return number / divisor;
+                }
+                catch (DivideByZeroException)
+                {
+                    //TODO: log error
+                    Console.WriteLine("Can't divide by 0");
+                    throw;//propage this error
+                }
+
+            }
+        }
+    }
+}
