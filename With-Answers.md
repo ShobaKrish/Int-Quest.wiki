@@ -143,3 +143,73 @@ update later in the same transaction to prevent the value from changing.
 SystemException class is used for CLR related runtime errors.
 Exception class includes important properties e.g Message, StackTrack, InnerException, data etc
 
+Attribute Routing
+
+
+What is Attribute Routing
+Using the [Route] attribute to define routes is called Attribute Routing
+
+How to enable Attribute Routing
+In ASP.NET Web API 2, Attribute Routing is enabled by default. The following line of code in WebApiConfig.cs file enables Attribute Routing.
+
+config.MapHttpAttributeRoutes()
+
+Example:
+public static class WebApiConfig
+{
+    public static void Register(HttpConfiguration config)
+    {
+        // Attribute routing.
+        config.MapHttpAttributeRoutes();
+
+        // Convention-based routing.
+        config.Routes.MapHttpRoute(
+            name: "DefaultApi",
+            routeTemplate: "api/{controller}/{id}",
+            defaults: new { id = RouteParameter.Optional }
+        );
+    }
+}
+
+Include [Route] attribute abpve the method in controller
+
+Example:
+
+public class BooksController : ApiController
+{
+    [Route("api/books")]
+    public IEnumerable<Book> GetBooks() { ... }
+
+    [Route("api/books/{id:int}")]
+    public Book GetBook(int id) { ... }
+
+    [Route("api/books")]
+    [HttpPost]
+    public HttpResponseMessage CreateBook(Book book) { ... }
+}
+
+
+Using Route Prefix:
+You can set a common prefix for an entire controller by using the [RoutePrefix] attribute:
+
+[RoutePrefix("api/books")]
+public class BooksController : ApiController
+{
+    // GET api/books
+    [Route("")]
+    public IEnumerable<Book> Get() { ... }
+
+    // GET api/books/5
+    [Route("{id:int}")]
+    public Book Get(int id) { ... }
+
+    // POST api/books
+    [Route("")]
+    public HttpResponseMessage Post(Book book) { ... }
+}
+
+
+Can we use both Attribute Routing and Convention-based routing in a single Web API project
+Yes, both the routing mechanisms can be combined in a single Web API project. The controller action methods that have the [Route] attribute uses Attribute Routing, and 
+
+the others without [Route] attribute uses Convention-based routing.
